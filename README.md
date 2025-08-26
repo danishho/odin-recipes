@@ -1,1 +1,2 @@
 # odin-recipes
+i created recipe with usign ordered and unordered list is it great way to re learn back html since i have the basic but not have solid foundation so this is why im here to strenghten my foundation
